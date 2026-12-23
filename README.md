@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="kosic.png" width="128" height="128" alt="Kosic App Icon" />
+  <img src="kosc.png" width="128" height="128" alt="Kosic App Icon" />
   <h1>Kosic</h1>
   <p><strong>A 100% offline Android music player built with Material 3 Expressive, Media3, and a native Rust audio DSP core.</strong></p>
 
