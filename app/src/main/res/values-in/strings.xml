@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aplikasi & Fallback -->
+    <string name="app_name">Kosic</string>
+    <string name="unknown_artist">Artis tidak diketahui</string>
+    <string name="unknown_album">Album tidak diketahui</string>
+    <string name="unknown_folder">Musik</string>
+    <string name="fallback_audio_title">Audio</string>
+
+    <!-- Navigasi & Aksi Umum -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_library">Pustaka</string>
+    <string name="nav_playlists">Playlist</string>
+    <string name="nav_search">Cari</string>
+
+    <string name="action_back">Kembali</string>
+    <string name="action_play">Putar</string>
+    <string name="action_pause">Jeda</string>
+    <string name="action_next">Berikutnya</string>
+    <string name="action_previous">Sebelumnya</string>
+    <string name="action_shuffle">Acak</string>
+    <string name="action_shuffle_all">Acak Semua</string>
+    <string name="action_repeat">Ulangi</string>
+    <string name="action_play_all">Putar Semua</string>
+    <string name="action_rescan">Pindai Ulang</string>
+    <string name="action_rescan_device">Pindai Perangkat</string>
+    <string name="action_rescan_library">Pindai ulang pustaka</string>
+    <string name="action_rescan_audio">Pindai Ulang Audio Perangkat</string>
+    <string name="action_see_all">Lihat Semua</string>
+    <string name="action_settings">Pengaturan</string>
+    <string name="action_favorite">Favorit</string>
+    <string name="action_more">Lainnya</string>
+    <string name="action_track_options">Opsi lagu</string>
+    <string name="action_create">Buat</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_rename">Ubah Nama</string>
+    <string name="action_add">Tambah</string>
+    <string name="action_done">Selesai</string>
+    <string name="action_clear">Hapus</string>
+    <string name="action_remove">Keluarkan</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_move_up">Pindah ke atas</string>
+    <string name="action_move_down">Pindah ke bawah</string>
+    <string name="action_turn_off">Matikan</string>
+    <string name="action_allow_access">Izinkan Akses</string>
+    <string name="action_allow_audio_access">Izinkan Akses Audio</string>
+    <string name="action_minimize_player">Kecilkan pemutar</string>
+    <string name="action_play_album">Putar album</string>
+    <string name="action_play_playlist">Putar playlist</string>
+
+    <!-- Format & Jumlah Umum -->
+    <string name="tracks_count">%1$d lagu</string>
+    <string name="songs_count">%1$d Lagu</string>
+    <string name="albums_on_device">%1$d album di perangkat</string>
+    <string name="artists_count">%1$d artis</string>
+    <string name="audio_files_count">%1$d berkas audio</string>
+    <string name="artist_tracks_subtitle">%1$s · %2$d lagu</string>
+    <string name="year_tracks_badge">%1$d · %2$d lagu</string>
+    <string name="library_counts_summary">%1$d lagu · %2$d album</string>
+    <string name="albums_tap_to_scan">%1$d album · Ketuk pindai</string>
+    <string name="state_on">AKTIF</string>
+    <string name="state_off">MATI</string>
+    <string name="state_off_title">Mati</string>
+    <string name="duration_seconds_short">%1$ddtk</string>
+    <string name="duration_minutes_short">%1$dmnt</string>
+
+    <!-- Enum: Urutan, Tab, Tema, Palet -->
+    <string name="sort_title">Judul A–Z</string>
+    <string name="sort_artist">Artis</string>
+    <string name="sort_newest">Terbaru Ditambahkan</string>
+    <string name="sort_duration">Durasi</string>
+    <string name="sort_prefix">Urut: %1$s</string>
+
+    <string name="tab_songs">Lagu</string>
+    <string name="tab_albums">Album</string>
+    <string name="tab_artists">Artis</string>
+    <string name="tab_folders">Folder</string>
+    <string name="tab_all">Semua</string>
+
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+
+    <string name="palette_ocean">Biru Laut</string>
+    <string name="palette_terracotta">Terakota Hangat</string>
+    <string name="palette_sage">Hijau Sage</string>
+
+    <!-- Enum: Smooth Mix & Transisi -->
+    <string name="mix_style_smooth">Halus</string>
+    <string name="mix_style_smooth_sub">Tumpang tindih equal-power kosinus/sinus</string>
+    <string name="mix_style_scurve">Kurva-S</string>
+    <string name="mix_style_scurve_sub">Transisi intro &amp; outro bertahap lembut</string>
+    <string name="mix_style_bass_swap">Bass Swap</string>
+    <string name="mix_style_bass_swap_sub">Peralihan bass crossover 2nd-order Rust</string>
+    <string name="mix_style_filter">Filter</string>
+    <string name="mix_style_filter_sub">Sapuan filter low-pass DJ resonan Rust</string>
+
+    <string name="transition_smooth">Halus</string>
+    <string name="transition_smooth_sub">Kurva crossfade equal-power</string>
+    <string name="transition_bass_swap">Bass Swap</string>
+    <string name="transition_bass_swap_sub">Memotong bass lagu keluar agar drop masuk bersih</string>
+    <string name="transition_filter">Filter</string>
+    <string name="transition_filter_sub">Menurunkan frekuensi tinggi saat perpindahan</string>
+    <string name="transition_hard_drop">Hard Drop</string>
+    <string name="transition_hard_drop_sub">Potongan beat cepat dengan micro-fade</string>
+
+    <!-- Pesan Status / Snackbar -->
+    <string name="status_play_next">\"%1$s\" diputar berikutnya</string>
+    <string name="status_added_to_queue">\"%1$s\" ditambahkan ke antrean</string>
+    <string name="status_playlist_created">Playlist \"%1$s\" dibuat</string>
+    <string name="status_playlist_deleted">Playlist dihapus</string>
+    <string name="status_already_in_playlist">Sudah ada di \"%1$s\"</string>
+    <string name="status_added_to_playlist">Ditambahkan ke \"%1$s\"</string>
+    <string name="status_sleep_timer_set">Timer tidur diatur %1$d menit</string>
+    <string name="status_sleep_timer_paused">Timer tidur menjeda pemutaran</string>
+    <string name="status_sleep_timer_eot">Akan jeda setelah lagu ini selesai</string>
+    <string name="status_eq_preset_saved">Preset EQ \"%1$s\" disimpan</string>
+    <string name="status_eq_preset_deleted">Preset EQ dihapus</string>
+
+    <!-- Beranda -->
+    <string name="greeting_morning">Selamat pagi</string>
+    <string name="greeting_afternoon">Selamat siang</string>
+    <string name="greeting_evening">Selamat malam</string>
+    <string name="home_listen_now">Dengarkan</string>
+    <string name="home_scanning">Memindai pustaka musik…</string>
+    <string name="home_empty_title">Pustaka masih kosong</string>
+    <string name="home_empty_subtitle">Tambahkan berkas audio lokal ke perangkat lalu pindai ulang.</string>
+    <string name="home_top_picks">Pilihan Untukmu</string>
+    <string name="home_top_picks_sub">Sorotan dari koleksimu</string>
+    <string name="home_recently_played">Baru Diputar</string>
+    <string name="home_newest_music">Musik Terbaru</string>
+    <string name="home_newest_music_sub">Baru ditambahkan ke perangkat</string>
+    <string name="home_made_for_you">Dibuat Untukmu</string>
+    <string name="home_made_for_you_sub">Mix otomatis offline</string>
+    <string name="home_quick_shuffle">Acak Cepat</string>
+    <string name="home_newest_mix">Mix Terbaru</string>
+    <string name="badge_new">BARU</string>
+    <string name="permission_title">Akses pustaka audio lokal</string>
+    <string name="permission_subtitle">100% offline. Musikmu tetap di perangkat tanpa izin jaringan sama sekali.</string>
+
+    <!-- Pustaka -->
+    <string name="library_no_tracks">Belum ada lagu terindeks</string>
+    <string name="library_permission_title">Izin audio diperlukan</string>
+    <string name="library_permission_subtitle">Berikan izin untuk menjelajahi lagu, album, artis, dan folder.</string>
+    <string name="library_no_music">Musik tidak ditemukan</string>
+    <string name="library_sort_options">Opsi urut dan putar</string>
+    <string name="collection_empty">Belum ada lagu di koleksi ini</string>
+
+    <!-- Playlist -->
+    <string name="playlists_subtitle">Mix pintar &amp; daftar buatanmu</string>
+    <string name="playlists_new">Baru</string>
+    <string name="playlists_smart_header">Playlist Pintar</string>
+    <string name="playlists_yours_header">Playlist Kamu</string>
+    <string name="playlists_favorites">Favorit</string>
+    <string name="playlists_most_played">Sering Diputar</string>
+    <string name="playlists_favorites_sub">%1$d lagu disukai</string>
+    <string name="playlists_most_played_sub">%1$d lagu teratas</string>
+    <string name="playlists_newest_sub">%1$d lagu terbaru</string>
+    <string name="playlists_recent_sub">%1$d lagu terakhir</string>
+    <string name="playlists_empty_title">Belum ada playlist buatan</string>
+    <string name="playlists_empty_subtitle">Buat playlist untuk mengatur suasana hati, olahraga, atau set favoritmu.</string>
+    <string name="playlists_create">Buat Playlist</string>
+    <string name="playlists_rename">Ubah Nama Playlist</string>
+    <string name="playlists_new_title">Playlist Baru</string>
+    <string name="playlists_name_label">Nama playlist</string>
+    <string name="playlists_delete_title">Hapus \"%1$s\"?</string>
+    <string name="playlists_delete_message">Berkas audio di perangkatmu tidak akan terhapus.</string>
+    <string name="playlists_detail_empty">Playlist masih kosong</string>
+    <string name="playlists_add_songs">Tambah Lagu</string>
+    <string name="playlists_add_songs_to">Tambah Lagu ke %1$s</string>
+    <string name="playlists_all_added">Semua lagu dari pustaka sudah ada di playlist ini.</string>
+
+    <!-- Opsi Lagu & Dialog -->
+    <string name="track_opt_play_next">Putar Berikutnya</string>
+    <string name="track_opt_add_queue">Tambah ke Antrean</string>
+    <string name="track_opt_add_favorite">Tambah ke Favorit</string>
+    <string name="track_opt_remove_favorite">Hapus dari Favorit</string>
+    <string name="track_opt_add_playlist">Tambah ke Playlist</string>
+    <string name="track_adding_label">Menambahkan \"%1$s\"</string>
+    <string name="track_create_new_playlist">Buat playlist baru</string>
+
+    <!-- Pencarian -->
+    <string name="search_placeholder">Lagu, album, artis…</string>
+    <string name="search_recent">Pencarian Terakhir</string>
+    <string name="search_newest_on_device">Terbaru di Perangkat</string>
+    <string name="search_no_results">Tidak ada hasil untuk \"%1$s\"</string>
+
+    <!-- Pemutar & Sheet -->
+    <string name="player_now_playing">SEDANG DIPUTAR</string>
+    <string name="player_nothing_playing">Tidak ada lagu diputar</string>
+    <string name="player_dock_queue">Antrean (%1$d)</string>
+    <string name="player_dock_timer">Timer</string>
+    <string name="player_dock_timer_on">Timer Aktif</string>
+    <string name="player_dock_lyrics">Lirik</string>
+    <string name="player_timer_eot">Timer: akhir lagu</string>
+    <string name="player_timer_remaining">Timer: %1$s</string>
+    <string name="lyrics_empty_title">Lirik offline tidak ditemukan</string>
+    <string name="lyrics_empty_subtitle">Letakkan berkas .lrc di folder yang sama atau tanamkan lirik di tag audio.</string>
+    <string name="sheet_speed_title">Kecepatan &amp; Audio</string>
+    <string name="sheet_speed_summary">Kecepatan %1$s · Nada %2$s</string>
+    <string name="sheet_reset_1x">Reset 1×</string>
+    <string name="sheet_fine_speed">Kecepatan Halus</string>
+    <string name="sheet_pitch">Nada (Pitch)</string>
+    <string name="sheet_skip_silence">Lewati Hening</string>
+    <string name="sheet_skip_silence_sub">Otomatis memangkas jeda hening di podcast &amp; lagu</string>
+    <string name="sheet_queue_title">Antrean (%1$d)</string>
+    <string name="sheet_queue_empty">Antrean kosong</string>
+    <string name="sheet_timer_title">Timer Tidur</string>
+    <string name="sheet_timer_pausing_in">Jeda dalam %1$s</string>
+    <string name="sheet_timer_pausing_eot">Pemutaran akan dijeda setelah lagu ini selesai</string>
+    <string name="sheet_timer_eot_button">Jeda di akhir lagu saat ini</string>
+
+    <!-- Kontrol Smooth Mix -->
+    <string name="mix_title">Smooth Mix (Intro–Outro)</string>
+    <string name="mix_subtitle_off">Padukan outro ke intro lagu berikutnya secara halus dengan Rust DSP</string>
+    <string name="mix_smart_trim_tag">Trim Pintar</string>
+    <string name="mix_blend_duration">Durasi Transisi</string>
+    <string name="mix_transition_style">Gaya Transisi (Rust DSP)</string>
+    <string name="mix_curve_bias">Bias Kurva</string>
+    <string name="mix_bias_balanced">Seimbang</string>
+    <string name="mix_bias_hold_outro">Tahan Outro</string>
+    <string name="mix_bias_early_intro">Intro Lebih Awal</string>
+    <string name="mix_bass_crossover">Crossover Bass</string>
+    <string name="mix_hz_value">%1$d Hz</string>
+    <string name="mix_smart_trim_title">Potong Ekor Hening Pintar</string>
+    <string name="mix_smart_trim_sub">Mendeteksi outro hening via RMS Rust agar transisi dimulai tanpa jeda kosong</string>
+    <string name="mix_legend_outro">Outro</string>
+    <string name="mix_legend_next_intro">Intro Berikutnya</string>
+
+    <!-- Equalizer -->
+    <string name="eq_title">Equalizer</string>
+    <string name="eq_active_status">Aktif · %1$s</string>
+    <string name="eq_bypassed_status">Nonaktif (Bypass)</string>
+    <string name="eq_reset_flat">Reset datar</string>
+    <string name="eq_presets">Preset</string>
+    <string name="eq_save_preset">Simpan Preset</string>
+    <string name="eq_delete_preset">Hapus preset</string>
+    <string name="eq_tab_bands">EQ 10-Band</string>
+    <string name="eq_tab_tone">Nada &amp; Dinamika</string>
+    <string name="eq_graphic_title">Preamp + Grafik 10-Band</string>
+    <string name="eq_double_tap_hint">Ketuk 2× slider untuk nol</string>
+    <string name="eq_preamp_short">PRE</string>
+    <string name="eq_bass_shelf">Bass Shelf</string>
+    <string name="eq_bass_shelf_sub">Filter low-shelf @ 100 Hz</string>
+    <string name="eq_treble_shelf">Treble Shelf</string>
+    <string name="eq_treble_shelf_sub">Filter high-shelf @ 8 kHz</string>
+    <string name="eq_stereo_balance">Keseimbangan Stereo</string>
+    <string name="eq_stereo_balance_sub">Pembobotan kanal Kiri / Kanan</string>
+    <string name="eq_balance_center">Tengah</string>
+    <string name="eq_balance_left">Kiri %1$d%%</string>
+    <string name="eq_balance_right">Kanan %1$d%%</string>
+    <string name="eq_limiter_title">Soft-Clip Limiter</string>
+    <string name="eq_limiter_sub">Menahan puncak di atas 0 dBFS dengan halus agar tidak pecah saat boost tinggi</string>
+    <string name="eq_save_dialog_title">Simpan Preset Equalizer</string>
+    <string name="eq_preset_name_label">Nama preset</string>
+    <string name="eq_preset_custom">Kustom</string>
+    <string name="eq_graph_title">Respons Frekuensi</string>
+    <string name="eq_metric_pre">Pre %1$s</string>
+    <string name="eq_metric_peak">Puncak %1$s</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_subtitle">DSP audio, tampilan &amp; pustaka offline</string>
+    <string name="settings_eq_on_badge">AKTIF · %1$s</string>
+    <string name="settings_eq_off_badge">10-Band · Mati</string>
+    <string name="settings_section_audio">Audio &amp; Pemutaran</string>
+    <string name="settings_eq_row_title">Equalizer 10-Band &amp; Nada</string>
+    <string name="settings_eq_row_sub_on">%1$s · Grafik respons frekuensi live</string>
+    <string name="settings_eq_row_sub_off">EQ grafis 31Hz–16kHz, preamp, bass, treble &amp; limiter</string>
+    <string name="settings_default_speed">Kecepatan Putar Bawaan</string>
+    <string name="settings_default_speed_sub">Mulai di %1$s — ketuk atau geser halus</string>
+    <string name="settings_skip_silence_sub">Pangkas jeda hening panjang secara otomatis</string>
+    <string name="settings_section_appearance">Tampilan</string>
+    <string name="settings_theme_mode">Mode Tema</string>
+    <string name="settings_dynamic_color">Warna Dinamis (Material You)</string>
+    <string name="settings_dynamic_color_sub">Sesuaikan warna permukaan dengan wallpaper sistem</string>
+    <string name="settings_dynamic_color_req">Memerlukan Android 12 atau lebih baru</string>
+    <string name="settings_signature_palette">Palet Pilihan</string>
+    <string name="settings_adaptive_player">Warna Pemutar Adaptif</string>
+    <string name="settings_adaptive_player_sub">Warnai layar pemutar &amp; dock dari sampul album</string>
+    <string name="settings_section_library">Pustaka Offline</string>
+    <string name="settings_stat_lists">Playlist</string>
+    <string name="settings_about_title">Kosic · Pemutar Offline Ekspresif</string>
+    <string name="settings_about_rust">Rust Native DSP Aktif (librust_core.so) · Jetpack Compose BOM 2026.12.00 · Media3 Dual-Deck. 100% offline.</string>
+    <string name="settings_about_kotlin">Kotlin DSP Fallback · Jetpack Compose BOM 2026.12.00 · Media3 Dual-Deck. 100% offline.</string>
+
+    <!-- Bahasa & Sub-Menu Pengaturan Gaya Android -->
+    <string name="lang_system">Ikuti Sistem</string>
+    <string name="lang_system_sub">Otomatis mengikuti bahasa perangkat</string>
+    <string name="lang_english">Inggris</string>
+    <string name="lang_english_native">English</string>
+    <string name="lang_indonesian">Indonesia</string>
+    <string name="lang_indonesian_native">Bahasa Indonesia</string>
+
+    <string name="settings_cat_appearance">Tampilan</string>
+    <string name="settings_cat_appearance_sub">Tema, Warna Dinamis, palet &amp; warna pemutar</string>
+    <string name="settings_cat_audio">Audio &amp; Pemutaran</string>
+    <string name="settings_cat_audio_sub">Kecepatan bawaan &amp; lewati hening</string>
+    <string name="settings_cat_smooth_mix">Smooth Mix</string>
+    <string name="settings_cat_smooth_mix_sub_off">Mati · Transisi intro–outro mulus</string>
+    <string name="settings_cat_equalizer">Equalizer</string>
+    <string name="settings_cat_equalizer_sub_off">Mati · EQ 10-band, bass, treble &amp; limiter</string>
+    <string name="settings_cat_language">Bahasa</string>
+    <string name="settings_language_desc">Pilih bahasa tampilan Kosic. Pemutaran audio tetap berjalan tanpa jeda.</string>
+    <string name="settings_cat_library_about">Pustaka &amp; Tentang</string>
+    <string name="settings_cat_library_about_sub">%1$d lagu · Versi %2$s</string>
+
+    <!-- Tentang Open-Source Ringkas -->
+    <string name="about_version">Versi %1$s</string>
+    <string name="about_open_source">Pemutar musik offline open-source</string>
+    <string name="about_repo_title">v1slvffy/kosic</string>
+    <string name="about_star_cta">Suka pakai Kosic? Bantu kasih bintang di GitHub untuk dukung pengembangannya.</string>
+    <string name="about_open_github">Beri Bintang di GitHub</string>
+
+    <!-- Equalizer Lega & Interaktif -->
+    <string name="eq_drag_graph_hint">Geser titik di grafik atau atur slider di bawah</string>
+    <string name="eq_preset_picker_title">Preset Equalizer</string>
+    <string name="eq_builtin_presets">Preset Bawaan</string>
+    <string name="eq_custom_presets">Preset Kamu</string>
+    <string name="eq_change_preset">Ganti</string>
+
+    <!-- Pemilih Lagu Multi-Select & Header Koleksi -->
+    <string name="status_added_multi_to_playlist">%1$d lagu ditambahkan ke \"%2$s\"</string>
+    <string name="picker_search_placeholder">Cari lagu, artis, album, folder…</string>
+    <string name="picker_select_all">Pilih Semua</string>
+    <string name="picker_clear_selection">Bersihkan</string>
+    <string name="picker_selected_count">%1$d dipilih</string>
+    <string name="picker_add_selected_cta">Tambah %1$d Lagu</string>
+    <string name="picker_add_one_cta">Tambah 1 Lagu</string>
+    <string name="picker_no_matching_songs">Tidak ada lagu yang cocok</string>
+    <string name="collection_duration_summary">%1$d lagu · %2$s</string>
+    <string name="folder_badge">FOLDER</string>
+    <string name="playlist_badge">PLAYLIST</string>
+</resources>
